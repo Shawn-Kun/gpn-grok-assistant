@@ -1,0 +1,17 @@
+Country_EN,Country_CN,Stores_Sep2024,Share_of_overseas_pct,Stores_2025YE_est,Data_as_of,Source,Note
+Indonesia,印度尼西亚,2667,55.7,2500,2024-09 snapshot; 2025YE est. secondary,Mixue Feb 2025 prospectus (HKEX); 2025YE est.: Xueqiu 2026-11 analysis,"Largest overseas market; 2025YE ~2,500 is a secondary estimate, not a company disclosure"
+Vietnam,越南,1304,27.2,1100,2024-09 snapshot; 2025YE est. secondary,Mixue Feb 2025 prospectus (HKEX); 2025YE est.: Xueqiu 2026-11 analysis,"Second-largest overseas market; 2025YE ~1,100 is a secondary estimate"
+Malaysia,马来西亚,337,7,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),CKGSB Feb 2025: >330 branches - consistent
+Thailand,泰国,272,5.7,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Philippines,菲律宾,98,2,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Cambodia,柬埔寨,40,0.8,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Laos,老挝,22,0.5,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Singapore,新加坡,22,0.5,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Australia,澳大利亚,12,0.3,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+South Korea,韩国,7,0.1,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),
+Japan,日本,5,0.1,,2024-09 snapshot,Mixue Feb 2025 prospectus (HKEX),2025YE ~4 per secondary reports; do NOT use 7 as the Sep-2024 baseline - prospectus says 5
+Overseas_subtotal_map,海外分国合计（地图求和）,4786,99.9,,2024-09 snapshot,Sum of the 11 rows above,"Prospectus overseas total is 4,792 - 6-store gap vs this sum is unexplained in the prospectus; do not force the sum"
+Overseas_total,海外合计,4792,100,2024-09,Mixue Feb 2025 prospectus (HKEX),"Outside mainland China, as of 2024-09-30",
+China_mainland,中国内地,40510,,55356,2024-09 / 2025 year-end,Prospectus table (2024-09) / Mixue 2025 annual report (2025YE),Two different time points - do not mix on one map without labelling
+Overseas_2025YE,海外合计（2025年底）,,,4467,2025 year-end,Mixue 2025 annual report (HKEX 2097),"Net -428 vs 4,895 at end-2024; 13 overseas countries/markets by then (incl. HK/Macau/US etc.)"
+Global_total_2025YE,全球合计（2025年底）,,,59823,2025 year-end,Mixue 2025 annual report (HKEX 2097),"China 55,356 (92.5%) + overseas 4,467 (7.5%)"

@@ -1,0 +1,16 @@
+Country_EN,Country_CN,Company_operated,Licensed,Total,Share_of_global_pct,Data_as_of,Source,Note
+United States,美国,10047,6813,16860,41.1,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)","CORRECTED: total is 16,860, not 16,864 as in the earlier draft - 10,047+6,813"
+China,中国,8009,,8011,19.5,FY2025 (ended 2025-09-28),Starbucks FY2025 10-K (company-operated) + secondary total,"Licensed China stores are hidden inside 10-K ""All Other"" - total ~8,011 is a secondary figure, use with ~"
+South Korea,韩国,0,2077,2077,5.1,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",All licensed; exact 10-K figure
+Japan,日本,1883,,2077,5.1,FY2025 (ended 2025-09-28),Starbucks FY2025 10-K (company-operated) + secondary total,"Licensed Japan stores hidden in ""All Other"" - total ~2,077 is a secondary estimate, use with ~"
+Canada,加拿大,967,480,1447,3.5,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Exact 10-K total
+United Kingdom,英国,524,900,1424,3.5,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Exact 10-K total; 113 licensed stores converted to company-operated in Q1 FY2025
+Turkey,土耳其,0,762,762,1.9,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Licensed only; exact 10-K figure
+Taiwan,中国台湾,0,592,592,1.4,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Licensed only; exact 10-K figure
+Indonesia,印度尼西亚,0,597,597,1.5,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Licensed only; exact 10-K figure
+Thailand,泰国,0,550,550,1.3,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Licensed only; exact 10-K figure
+Philippines,菲律宾,0,520,520,1.3,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Licensed only; exact 10-K figure
+Latin America (region),拉丁美洲（地区合计）,0,1813,1813,4.4,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",REGION not a country - do not plot as one point; Mexico ~700 is a secondary estimate inside it
+All Other (residual),其他市场（剩余合计）,75,4372,4447,10.9,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",Residual across ~70 markets incl. China/Japan licensed stores - do not plot as one point
+Siren Retail,臻选烘焙工坊等,9,0,9,0,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)",4 North America + 5 International; negligible for the map
+Global_total,全球合计,21514,19476,40990,100,FY2025 (ended 2025-09-28),"Starbucks FY2025 10-K, Item 1 (SEC)","89 markets; 52% company-operated / 48% licensed; reconciliation: named exact totals + China/Japan company-operated + LatAm + All Other + Siren = 40,990"
